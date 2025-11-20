@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Paul Baou</title>
+
+    <style>
+        /* GLOBAL */
+        body {
+            margin: 0;
+            padding: 0;
+            background: #eefaf3;
+            font-family: "Poppins", Arial, sans-serif;
+            color: #16423C;
+        }
+
+        .cv {
+            max-width: 1000px;
+            width: 92%;
+            margin: 40px auto;
+            display: grid;
+            grid-template-columns: 30% 70%;
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0, 120, 90, 0.15);
+        }
+
+        /* LEFT COLUMN */
+        .left {
+            background: linear-gradient(160deg, #1AAC8A, #167E6F);
+            color: white;
+            padding: 35px 25px;
+        }
+
+        .name {
+            font-size: 26px;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            margin-top: -3px;
+            font-size: 14px;
+            opacity: 0.9;
+        }
+
+        .left h3 {
+            margin-top: 28px;
+            border-bottom: 2px solid rgba(255,255,255,0.4);
+            padding-bottom: 4px;
+            font-size: 17px;
+        }
+
+        .info, .skills {
+            list-style: none;
+            padding-left: 0;
+            font-size: 14px;
+        }
+
+        .info li {
+            margin-bottom: 8px;
+        }
+
+        .skill-tag {
+            background: rgba(255,255,255,0.15);
+            padding: 6px 10px;
+            display: inline-block;
+            margin: 5px 6px 0 0;
+            border-radius: 8px;
+            font-size: 13px;
+        }
+
+        /* RIGHT COLUMN */
+        .right {
+            padding: 40px 35px;
+        }
+
+        h2 {
+            font-size: 22px;
+            color: #167E6F;
+            border-left: 5px solid #1AAC8A;
+            padding-left: 10px;
+        }
+
+        h3 {
+            margin-bottom: 4px;
+            color: #16423C;
+        }
+
+        .date {
+            font-size: 13px;
+            color: #5b766f;
+            margin-bottom: 5px;
+        }
+
+        .exp-list li {
+            margin-bottom: 7px;
+        }
+
+        /* RESPONSIVE */
+        @media(max-width: 800px) {
+            .cv {
+                grid-template-columns: 1fr;
+            }
+            .left {
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="cv">
+
+    <!-- LEFT COLUMN -->
+    <div class="left">
+        <div class="name">Paul Baou</div>
+        <div class="subtitle">Élève en Bac Pro MTN — Recherche de stage</div>
+
+        <h3>Contact</h3>
+        <ul class="info">
+            <li><strong>Tél :</strong> 50.54.79</li>
+            <li><strong>Email :</strong> paul.baou@outlook.fr</li>
+        </ul>
+        <img src="photo paul.png" alt="">
+        <h3>Compétences</h3>
+        <div>
+            <span class="skill-tag">Word</span>
+            <span class="skill-tag">PowerPoint</span>
+            <span class="skill-tag">Recherche Internet</span>
+            <span class="skill-tag">Montage PC</span>
+            <span class="skill-tag">Nettoyage matériel</span>
+        </div>
+    </div>
+
+    <!-- RIGHT COLUMN -->
+    <div class="right">
+
+        <h2>Expérience</h2>
+
+        <h3>Stage — Répar Media Stor, Vallée des Colons</h3>
+        <div class="date">21/07 au 08/08/2025</div>
+        <ul class="exp-list">
+            <li>Réparation de PC portables et d’unités centrales</li>
+            <li>Démontage et nettoyage de composants informatiques</li>
+        </ul>
+
+        <h3>Stage — Renew PC, Ducos</h3>
+        <div class="date">17/04 au 08/05/2024</div>
+        <ul class="exp-list">
+            <li>Formatage de disques durs</li>
+            <li>Démontage et remontage de PC</li>
+            <li>Rangement du dock</li>
+        </ul>
+
+        <h2>Formation</h2>
+
+        <h3>Bac Pro MTN — Lycée Polyvalent du Mont-Dore</h3>
+        <div class="date">2025 – 2027</div>
+        <ul>
+            <li>En cours</li>
+        </ul>
+
+        <h3>Brevet — Collège Edmée Varin, Auteuil</h3>
+        <div class="date">2021 – 2024</div>
+        <ul>
+            <li>Obtenu avec mention assez bien</li>
+        </ul>
+
+    </div>
+
+</div>
+
+</body>
+</html>
